@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--     <link rel="stylesheet" href="./css/styles.css">
+ -->
+    <title>Clase video 2</title>
+</head>
+<!--  -->
+
+<body>
+    <section>
+        <p>Tabla ejemplo 1</p>
+
+        <table border="1">
+            <caption>
+                Notas por materia
+            </caption>
+            <thead>
+                <tr>
+                    <th>Estudiante</th>
+                    <th>Materia</th>
+                    <th>Nota</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ana</td>
+                    <td>Matemática</td>
+                    <td rowspan="3">9</td>
+                </tr>
+
+                <tr>
+                    <td>Lengua</td>
+                    <td>8</td>
+                </tr>
+
+                <tr>
+                    <td>Promedio general</td>
+                    <td>8.5</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <p>Tabla ejemplo 2</p>
+        <table border="1">
+            <caption>
+                Notas por materia
+            </caption>
+            <thead>
+                <tr>
+                    <th>Estudiante</th>
+                    <th>Materia</th>
+                    <th>Nota</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2">Ana</td>
+                    <td>Matemática</td>
+                    <td>9</td>
+                </tr>
+
+                <tr>
+                    <td>Lengua</td>
+                    <td>8</td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">Promedio general</td>
+                    <td>8.5</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>A ver si salen los dias de la semana</p>
+        <table border="1">
+            <caption>
+                Días de la semana con lindos numeritos:
+            </caption>
+            <thead>
+                <tr>
+                    <th>Lunes</th>
+                    <th>Martes</th>
+                    <th>Miercoles</th>
+                    <th>Jueves</th>
+                    <th>Viernes</th>
+                    <th>Sabado</th>
+                    <th>Domingo</th>
+                    <th rowspan="2">hola</th>
+                    <th rowspan="3">escribo otra cosa nose lo que sea</th>
+                    <th rowspan="2">nada</th>
+                </tr>
+                <tr>
+                    <th colspan="7">tambien horizontalmente mira que jodon</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>2</td>
+                    <td>3</td>
+                    <td>4</td>
+                    <td>5</td>
+                    <td>6</td>
+                    <td>7</td>
+                    <td rowspan="2" colspan="2">a ver si puedo dos</td>
+                    <td rowspan="1">que ocupe todo</td>
+                </tr>
+
+                <tr>
+                    <td colspan="7">Aca ocupo toda la fila horizontalmente</td>
+                    <td class="queOcupetodo" rowspan="1">que ocupe todo</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Formularios</h2>
+    </section>
+
+    <form action="https://formspree.io/f/mqayaqdv" method="post">
+        <div></div>
+        <label for="nombre">Nombre:</label>
+        <input placeholder="nombre" type="text" id="nombre" />
+        <div>
+            <label for="pass">Contraseña:</label>
+            <input placeholder="password" type="password" id="pass" />
+        </div>
+
+        <div>
+            <h2>Hobbies con varias selecciones</h2>
+
+            <label class="musica" for="">
+                <input type="checkbox" name="hobbies" id="" />Musica
+            </label>
+        </div>
+        <div>
+            <label for="">
+                <input type="checkbox" name="hobbies" id="" />Programar
+            </label>
+        </div>
+        <div>
+            <label for="">
+                <input type="checkbox" name="hobbies" id="" />Deportes
+            </label>
+        </div>
+
+        <div>
+            <h2>Genero con radio solo 1</h2>
+
+            <label for="">
+                <input type="radio" name="genero" id="" />Femenino
+            </label>
+        </div>
+        <div>
+            <label for="">
+                <input type="radio" name="genero" id="" />Masculino
+            </label>
+        </div>
+        <div>
+            <label for="">
+                <input type="radio" name="genero" id="" />Elicoptero de combate
+            </label>
+        </div>
+
+        <button type="submit">Envia Guachin dale!!</button>
+        <button type="reset">reseteame esta</button>
+    </form>
+</body>
+
+</html>

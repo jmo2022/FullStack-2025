@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul,
+ol,
+li {
+    list-style-type: none;
+
+
+}
+
+
+body {
+
+    background-image: url(./img/monin.jpg);
+    background-size: contain;
+    background-repeat: repeat;
+    
+}
+
+
+
+
+section.productos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    
+
+
+
+}
+
+
+
+section.productos article {
+    display: flex;
+    flex-direction: column;
+    border: 5px solid gold;
+    background-color: grey;
+    align-items: center;
+    justify-content: center;
+    width: 450px;
+    height: 700px;
+    margin: 40px;
+    background-image: url(./img/hojas.jpg);
+    background-size: cover;
+    border-radius: 100px;
+    
+
+}
+
+.titulo {
+    color: gold;
+    border: 8px solid rgb(12, 12, 12);
+    border-radius: 15px;
+    background-color: rgba(22, 15, 15, 0.5);
+    margin: 25px;
+    height: 80px;
+    padding: 10px;
+    justify-content: center;
+    align-content: center;
+    text-decoration: underline;
+    font-size: 45px;
+    text-shadow: -1px 1px white;
+    border-image: url(./img/moneda.jpg);
+    
+
+
+}
+
+
+.banana {
+    height: 255px;
+    border: 2px inset black;
+
+}
+
+
+
+
+.descripcion {
+    color: gold;
+    height: 50px;
+    align-content: center;
+    font-size: 18px;
+    margin: 25px 0px 25px 0px;
+    border: 1px solid black;
+    background-color:rgba(0, 0, 0, 0.3);
+    border-style: inset;
+    padding: 5px;
+    text-align: center;
+    border-radius: 45px;
+}
+
+.precio {
+    background-color: black;
+    background-image: url(./img/moneda.jpg);
+    background-size: cover;
+    padding: 10px;
+    color: black;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 80px;
+    border: 2px solid black;
+    align-content: center;
+    justify-items: center;
+    text-shadow: -1px 1px white;
+
+}
+
+
+.boton {
+
+
+    color: gold;
+    background-color: rgba(0,0,0,0.5);
+    padding: 10px;
+    margin: 15px;
+    padding: 10px 25px;
+    font-size: 35px;
+    text-shadow: -1px 1px black;
+    
+
+
+
+
+
+
+}
+
+
+
+nav ul {
+    display: flex;
+    background-color: grey;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 80px;
+    border: 5px solid gold;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    background-image: url(./img/hojas.jpg);
+    background-size: cover;
+
+}
+
+nav ul li a {
+    color:black;
+    font-size: 22px;
+    text-shadow: -1px 1px white;
+    text-shadow: 1px -1px white;
+    background-color: rgba(22, 11, 11, 0.5);
+    padding: 12px;
+    border: 2px solid wheat;
+    border-radius: 25px;
+    background-image: url(./img/moneda.jpg);
+    background-size: cover;
+
+
+
+}
+
+h1 {
+
+    font-size:60px;
+    text-align: center;
+    text-decoration: underline overline;
+    color: gold;
+    background-color: black;
+    background-image: url(./img/hojas.jpg);
+    background-size: cover;
+    padding: 30px;
+    border: 1px solid white;
+    text-shadow: -1px 1px white;
+
+
+
+}
+

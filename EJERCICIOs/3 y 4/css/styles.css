@@ -1,0 +1,84 @@
+*{
+    box-sizing: border-box;
+    border: 1px solid red;
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+ul, ol, li{
+    list-style-type: none;
+}
+
+
+
+
+main{
+    background-image: url(../img/hojas.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    height:100vh;
+}
+
+
+h1{
+    color: yellowgreen;
+    font-size: 40px;
+    background-color: black;
+}
+.orange{
+    color: orange;
+    background-color: blanchedalmond;
+    text-align: center;
+}
+
+main{
+    background-color: rgba(14, 34, 221,0.3);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+.titulo2{
+    text-align: center;
+    color: white;
+    background-color: rgba(0,0,0,0.5)
+}
+
+
+header{
+    background-color: teal;
+    cursor: pointer;
+    
+    }
+
+a{
+    text-decoration: none;
+    color: red;
+}  
+
+ul li {
+    
+    text-align: center;
+    list-style-type: none;
+    background-color: aliceblue;
+}
+
+
+.musica{
+
+    background-color: red;
+
+}
+
+
+thead tr th {
+    background-color: brown;
+}
+
+.queOcupetodo{
+    color:white;
+    background-color: black;
+    font-size: small;
+    text-align: center;
+}
